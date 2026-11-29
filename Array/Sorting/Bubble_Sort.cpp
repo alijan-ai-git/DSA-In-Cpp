@@ -18,6 +18,19 @@ int main()
             }
         }
     }
+
+    // //	Bubble sort code second version
+	// for(int i=size-1; i>0; i--)  // i = size -2 because we are comparing with next element, if size is 5 then last element index 
+	// {
+	// 	for(int j=0; j<i; j++)
+	// 	{
+	// 		if(arr[j]>arr[j+1])
+	// 		{
+	// 			swap(arr[j],arr[j+1]);
+	// 		}
+	// 	}
+	// }
+    
     cout << "Sorted array: ";
     for (int i = 0; i < n; i++)
     {

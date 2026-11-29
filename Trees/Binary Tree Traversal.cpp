@@ -1,6 +1,7 @@
 #include<iostream>
 #include<queue>
 using namespace std;
+
 class Node
 {
 	public:
@@ -13,6 +14,7 @@ class Node
 			Left = Right = NULL;
 		}
 };
+
 void PreOder(Node* Root)
 {
 	if(Root==NULL)
